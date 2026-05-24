@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Fredoka', sans-serif;
+
+    background: linear-gradient(180deg, #6f85d6, #91a7f2, #dfe7ff);
+
+    min-height: 100vh;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.card-carta {
+
+    width: 100%;
+    max-width: 750px;
+
+    background-color: rgba(255,255,255,0.78);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 35px;
+
+    padding: 30px;
+
+    border: 3px solid rgba(255,255,255,0.4);
+
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.15);
+
+    text-align: center;
+}
+
+h1 {
+
+    color: #32446b;
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+
+    color: #6c7ba8;
+
+    margin-bottom: 35px;
+}
+
+.texto-carta {
+
+    background-color: rgba(255,255,255,0.45);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    text-align: left;
+
+    line-height: 1.9;
+
+    color: #4f5f8f;
+
+    font-size: 17px;
+
+    box-shadow: inset 0px 0px 10px rgba(255,255,255,0.4);
+
+    margin-bottom: 30px;
+}
+
+.texto-carta p {
+
+    margin-bottom: 20px;
+}
+
+.assinatura {
+
+    text-align: right;
+
+    font-size: 18px;
+
+    color: #32446b;
+}
+
+button {
+
+    padding: 14px 25px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background: linear-gradient(135deg, #6b8cff, #4b63c9);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-family: 'Fredoka', sans-serif;
+
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .card-carta {
+
+        padding: 22px;
+    }
+
+    .texto-carta {
+
+        font-size: 15px;
+
+        line-height: 1.8;
+    }
+
+}
